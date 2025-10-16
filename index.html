@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Tracker</title>
+</head>
+<body>
+    <header>
+        <h1>Weather Tracker</h1>
+        <p>Whether you're watching the weather or want a warning on the warm and windy, you're welcome to witness it here! </p>
+        <div>
+            <label for="location-input">City/Zip Code</label>
+            <input type="text" id="location-input" placeholder="Enter city or zip code" class="location-input">
+        </div>
+    </header>
+    <section>
+        <div>
+            <img
+            src="https://img.freepik.com/free-photo/small-clouds-with-sun_1204-16.jpg" 
+            alt="Depicting the forecast"
+            id="forecast-image"
+            width="300" height="200"
+            />
+        <h2 id="location-name">Location Name</h2>
+        </div>
+            <h3>Forecast</h3>
+                <ul>
+                    <li>
+                        <div>
+                            <h4>Date</h4>
+                            <span id="date">Oct 16th, 2025</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h4>Temperature</h4>
+                            <span id="weather-detail">Sunny</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h4>Average Temperature</h4>
+                            <span id="temp-detail">80F</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h4>Humidity</h4>
+                            <span id="humidity-detail">50%</span>
+                        </div>
+                    </li>
+                </ul>
+        </div>
+        </div>
+
+        <div>
+            <button id="prev-weather-btn">Previous Day</button>
+            <button id="get-weather-btn">Get Weather</button>
+            <button id="next-weather-btn">Next Day</button>
+        </div>
+
+
+
+    </section>
+
+    <footer>
+        <ul>
+            <li>
+                <p>&copy; 2025 Weather Tracker</p>
+            </li>
+            <li><a href="https://www.linkedin.com/in/alexa1jimenez/">Linkedin</a></li>
+            <li><a href="https://github.com/alexajimenez01">GitHub</a></li>
+        </ul>
+    </footer>
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
